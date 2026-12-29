@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>随遇 SUIYU · 设计图预览</title>
+  <meta name="description" content="随遇 SUIYU 随机城市探索旅行网站的设计图预览：PC 与手机端首页、城市轮播、七维榜单、老虎机随机抽取、城市旅行手册、信息架构与交接说明。">
+  <meta name="theme-color" content="#0d1a14">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b43619'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='40' font-family='serif' font-weight='700' fill='%23f6f1e7'%3E%E9%81%87%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/preview.css">
+</head>
+<body>
+  <div class="dp-progress" id="dpProgress" aria-hidden="true"></div>
+
+  <header class="dp-topbar" id="dpTopbar">
+    <a class="dp-brand" href="#dpTop" aria-label="随遇 SUIYU 设计图预览">
+      <span class="brand-seal" aria-hidden="true">遇</span>
+      <span class="brand-word">随遇</span>
+      <span class="brand-sub">SUIYU</span>
+    </a>
+    <nav class="dp-nav" aria-label="设计预览目录">
+      <a href="#overview">概览</a>
+      <a href="#visual">视觉</a>
+      <a href="#pc">PC 首页</a>
+      <a href="#mobile">手机端</a>
+      <a href="#roller">随机抽取</a>
+      <a href="#city">城市手册</a>
+      <a href="#atlas132">图鉴 132</a>
+      <a href="#ia">信息架构</a>
+      <a href="#handoff">交接</a>
+    </nav>
+    <a class="dp-open" href="index.html" target="_blank" rel="noopener">
+      打开交互原型
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6"></path><path d="M8 6h10v10"></path></svg>
+    </a>
+  </header>
+
+  <main id="dpTop">
+    <section class="dp-cover" aria-label="封面">
+      <div class="dp-cover__inner">
+        <div class="dp-cover__copy">
+          <p class="dp-eyebrow">DESIGN PREVIEW / 01 · 2026</p>
+          <h1>
+            <span class="dp-cover__brand">随遇</span>
+            <em>SUIYU</em>
+          </h1>
+          <p class="dp-cover__line">把下一站，<br>交给偶然。</p>
+          <p class="dp-cover__desc">随机探索世界城市的旅行灵感网站。一次点击，抽出一座城市；七个维度，读完一座城；再用一本旅行手册，把偶然变成出发的理由。</p>
+          <div class="dp-cover__tags">
+            <span>随机城市抽取</span>
+            <span>七维旅行榜单</span>
+            <span>城市旅行手册</span>
+            <span>PC + Mobile</span>
+          </div>
+          <div class="dp-cover__actions">
+            <a class="dp-btn dp-btn--light" href="index.html" target="_blank" rel="noopener">打开交互原型 →</a>
+            <a class="dp-btn dp-btn--ghost-light" href="#overview">先看设计说明 ↓</a>
+          </div>
+        </div>
+        <div class="dp-cover__visual" aria-label="桌面端与手机端首页预览">
+          <figure class="dp-browser dp-cover__screen">
+            <div class="dp-browser__bar" aria-hidden="true">
+              <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+              <span class="dp-browser__url">suiyu.travel / 首页 · 城市轮播</span>
+              <span class="dp-browser__size">1440 × 900</span>
+            </div>
+            <img src="previews/pc-01-home-hero.jpg" alt="随遇 PC 端首页：京都城市轮播封面">
+          </figure>
+          <figure class="dp-cover__phone">
+            <img src="previews/mobile-01-home-hero.png" alt="随遇手机端首页：京都城市轮播封面">
+          </figure>
+          <span class="dp-cover__stamp" aria-hidden="true">CITY ROLLER<br>NO. 001<br>EST. 2026</span>
+        </div>
+      </div>
+      <div class="dp-cover__foot" aria-hidden="true">
+        <span>SCROLL TO EXPLORE</span>
+        <span>DESIGN PREVIEW · NOT FOR PRODUCTION</span>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--paper" id="overview" aria-labelledby="overviewTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>01</b> THE BRIEF / 设计命题</p>
+            <h2 id="overviewTitle">不是搜索目的地，<br>而是<em>遇见</em>下一站。</h2>
+          </div>
+          <p class="dp-lede">旅行网站总在教人「做选择」。随遇反过来：先给一次偶然，再用清晰、完整、值得信任的信息，让这次偶然成为一个可以出发的决定。</p>
+        </header>
+
+        <div class="dp-broadside">
+          <div class="dp-broadside__statement">
+            <span class="dp-broadside__label">POSITIONING / 产品定位</span>
+            <p>我们不给用户一张<br>无穷无尽的地图。</p>
+            <p>我们给一次<em>偶然</em>，<br>再给它一本足够完整的<em>说明书</em>。</p>
+          </div>
+          <div class="dp-broadside__body">
+            <p>「随遇」把旅行网站从「搜索—比较—决定」的漫长路径里拉出来，改用一个更像抽签的动作：<strong>摇一次</strong>。用户不需要先知道自己想去哪，只需要愿意看看命运递来的城市。</p>
+            <p>设计要做的，是让随机显得值得信赖。首页以杂志封面般的城市轮播建立向往，以老虎机三滚轴制造仪式感，以 7 个维度的榜单提供可比较的判断依据，最后用一份完整的城市手册接住每一次抽中。</p>
+            <div class="dp-stat-grid" aria-label="项目关键数字">
+              <div class="dp-stat"><strong>132</strong><span>个图鉴目的地</span></div>
+              <div class="dp-stat"><strong>132</strong><span>个可抽取目的地</span></div>
+              <div class="dp-stat"><strong>7</strong><span>个旅行维度</span></div>
+              <div class="dp-stat"><strong>3</strong><span>个星标 / 图鉴条目</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dp-principles">
+          <article class="dp-principle">
+            <span>01 / SERENDIPITY</span>
+            <h3>偶然，但不随便</h3>
+            <p>三只滚轴从 132 个可抽取的目的地中均匀抽取。抽中之后不是终点：票根上先给指数与一句话印象，再把用户送进完整的城市手册。</p>
+          </article>
+          <article class="dp-principle">
+            <span>02 / EDITORIAL TRUST</span>
+            <h3>像一本旅行杂志</h3>
+            <p>大幅摄影、衬线地名、编号、坐标与邮戳，让信息有呼吸也有出处。评分明确标注为编辑部示意，不把设计数据伪装成权威统计。</p>
+          </article>
+          <article class="dp-principle">
+            <span>03 / ONE-HAND TRAVEL</span>
+            <h3>两只手都能用</h3>
+            <p>PC 端保留编辑排版的宽松与对照；手机端改成单列叙事、横向滑动榜单与固定底部操作条。所有触控目标不小于 44px。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--deep" id="visual" aria-labelledby="visualTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>02</b> VISUAL SYSTEM / 视觉系统</p>
+            <h2 id="visualTitle">暖纸、松墨，<br>一点<em>朱砂</em>。</h2>
+          </div>
+          <p class="dp-lede">视觉方向是「旅行杂志 × 登机牌」：以暖纸色为底，深松绿承载叙事，朱砂红只留给主行动和邮戳。大字衬线负责情绪，小号坐标与编号负责秩序。</p>
+        </header>
+
+        <div class="dp-visual-grid">
+          <div class="dp-panel">
+            <div class="dp-panel__label"><span>COLOR / 色彩</span><span>six tones</span></div>
+            <div class="dp-swatches">
+              <div class="dp-swatch dp-swatch--ink"><div><strong>松墨</strong><span>PINE INK</span></div><code>#14241C</code></div>
+              <div class="dp-swatch dp-swatch--paper"><div><strong>纸白</strong><span>PAPER</span></div><code>#F4EFE4</code></div>
+              <div class="dp-swatch dp-swatch--night"><div><strong>深林</strong><span>NIGHT</span></div><code>#0D1A14</code></div>
+              <div class="dp-swatch dp-swatch--red"><div><strong>朱砂</strong><span>VERMILION</span></div><code>#B43619</code></div>
+              <div class="dp-swatch dp-swatch--gold"><div><strong>暖金</strong><span>GOLD</span></div><code>#D6A348</code></div>
+              <div class="dp-swatch dp-swatch--sage"><div><strong>苔绿</strong><span>SAGE</span></div><code>#9EB2A0</code></div>
+            </div>
+          </div>
+          <div class="dp-panel">
+            <div class="dp-panel__label"><span>TYPOGRAPHY / 字体</span><span>three voices</span></div>
+            <div class="dp-type-row">
+              <small>中文标题<br>Noto Serif SC Variable · 700</small>
+              <div class="dp-spec-serif">随遇而安</div>
+            </div>
+            <div class="dp-type-row">
+              <small>拉丁展示<br>Fraunces · Italic 500</small>
+              <div class="dp-spec-display">Where next, by chance.</div>
+            </div>
+            <div class="dp-type-row">
+              <small>正文 / 数据<br>Noto Sans SC Variable · 400–600</small>
+              <div class="dp-spec-sans">把下一站交给偶然。132 个图鉴目的地，132 个可抽取目的地，7 个旅行维度。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dp-motifs" aria-label="视觉母题">
+          <div class="dp-motif dp-motif--stamp">
+            <div class="dp-stamp">随遇<br>中签</div>
+            <span>STAMP<br>结果邮戳</span>
+          </div>
+          <div class="dp-motif dp-motif--ticket">
+            <div class="dp-ticket"><b>里斯本</b> → <span>黄昏</span></div>
+          </div>
+          <div class="dp-motif">
+            <span>COORDINATES / 坐标</span>
+            <div class="dp-coords"><strong>35.0116° N</strong><span>135.7681° E</span></div>
+          </div>
+          <div class="dp-motif">
+            <span>SEVEN DIMENSIONS / 七维</span>
+            <div class="dp-dim-demo"><b>01</b> 气候 <b>02</b> 美食 <b>03</b> 宜居 <b>04</b> 交通 <b>05</b> 安全 <b>06</b> 景点 <b>07</b> 文化</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--paper" id="pc" aria-labelledby="pcTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>03</b> DESKTOP HOME / PC 首页</p>
+            <h2 id="pcTitle">先是一张封面，<br>再是一台<em>老虎机</em>。</h2>
+          </div>
+          <p class="dp-lede">首屏用 5 张城市封面建立向往，并把「摇一个别的」放在主按钮旁边；向下滚动，随机老虎机、七维榜单与城市图鉴依次展开，形成「被吸引 → 想试试 → 可比较 → 去探索」的节奏。</p>
+        </header>
+
+        <figure class="dp-browser">
+          <div class="dp-browser__bar" aria-hidden="true">
+            <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+            <span class="dp-browser__url">suiyu.travel / 首页 · 城市轮播</span>
+            <span class="dp-browser__size">1440 × 900</span>
+          </div>
+          <img src="previews/pc-01-home-hero.jpg" alt="随遇 PC 首页首屏：京都轮播大图、主标题与打开城市手册按钮">
+        </figure>
+
+        <div class="dp-annotations">
+          <article class="dp-anno">
+            <span>01 / HERO</span>
+            <h4>五张城市封面</h4>
+            <p>7 秒自动轮播，左右箭头、编号分页与右侧城市索引同步；支持触屏左右滑动。</p>
+          </article>
+          <article class="dp-anno">
+            <span>02 / ROLLER</span>
+            <h4>随机入口始终可达</h4>
+            <p>顶栏「摇个城市」、首屏次按钮、老虎机主按钮和移动端 Dock 中心键共用同一个动作。</p>
+          </article>
+          <article class="dp-anno">
+            <span>03 / THE INDEX</span>
+            <h4>三个范围，七张榜单</h4>
+            <p>中国 36 / 亚洲 58 / 全球 132；横向对比气候、美食、宜居、交通、安全、景点、文化。</p>
+          </article>
+          <article class="dp-anno">
+            <span>04 / CITY FILES</span>
+            <h4>从图鉴走进城市</h4>
+            <p>4 张编辑精选打开 132 个目的地图鉴；每张卡用高清城市照片，点进去是地图、按实际设置的 2–5 个星标与简要攻略。</p>
+          </article>
+        </div>
+
+        <div class="dp-longshot">
+          <div class="dp-longshot__head">
+            <span>FULL PAGE / 整页长图</span>
+            <span>1440 × 5162 · 在框内滚动查看 ↓</span>
+          </div>
+          <div class="dp-longshot__scroll">
+            <img src="previews/pc-02-home-full.jpg" alt="随遇 PC 首页整页长图：轮播、随机老虎机、七维榜单、城市图鉴与结尾" loading="lazy">
+          </div>
+        </div>
+
+        <div class="dp-subhead">
+          <h3>范围 Tab：同一组榜单，三套答案</h3>
+          <span>CHINA 08 · ASIA 16 · WORLD 24</span>
+        </div>
+        <div class="dp-pair">
+          <figure>
+            <div class="dp-browser">
+              <div class="dp-browser__bar" aria-hidden="true">
+                <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+                <span class="dp-browser__url">suiyu.travel / 榜单 · 中国</span>
+                <span class="dp-browser__size">1440 × 900</span>
+              </div>
+              <img src="previews/pc-04-rankings-china.jpg" alt="中国范围下的七维旅行榜单">
+            </div>
+            <figcaption><span>范围 = 中国 · 8 城 · 三亚 / 成都 / 杭州分别领跑气候、美食、宜居榜</span><span>Tab 01</span></figcaption>
+          </figure>
+          <figure>
+            <div class="dp-browser">
+              <div class="dp-browser__bar" aria-hidden="true">
+                <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+                <span class="dp-browser__url">suiyu.travel / 榜单 · 全球</span>
+                <span class="dp-browser__size">1440 × 900</span>
+              </div>
+              <img src="previews/pc-05-rankings-world.jpg" alt="全球范围下的七维旅行榜单">
+            </div>
+            <figcaption><span>范围 = 全球 · 132 城 · 榜单内容整体替换，选中态与范围计数同步</span><span>Tab 03</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--deep" id="mobile" aria-labelledby="mobileTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>04</b> MOBILE / 手机端</p>
+            <h2 id="mobileTitle">把一张旅行杂志，<br>收进<em>一只手掌</em>。</h2>
+          </div>
+          <p class="dp-lede">手机端不是把 PC 等比缩小：首屏文字与按钮重排成单列；榜单变成横向滑动的整张卡片；城市手册把收藏与「摇下一个城市」固定在底部，随时可以继续出发。</p>
+        </header>
+
+        <div class="dp-phone-grid">
+          <div class="dp-phone-item">
+            <div class="dp-phone-frame"><img src="previews/mobile-01-home-hero.png" alt="手机端首页首屏：京都封面、主按钮与底部 Dock"></div>
+            <div class="dp-phone-cap"><b>01</b><div><strong>封面轮播</strong><span>全屏城市摄影压在左下，底部 Dock 中央是一键「摇城市」。</span></div></div>
+          </div>
+          <div class="dp-phone-item">
+            <div class="dp-phone-frame"><img src="previews/mobile-02-rankings-china.png" alt="手机端榜单：中国范围与第一张气候榜"></div>
+            <div class="dp-phone-cap"><b>02</b><div><strong>三范围 Tab + 七榜横滑</strong><span>Tap 目标占满整行；每张榜单保留 5 个城市与评分。</span></div></div>
+          </div>
+          <div class="dp-phone-item">
+            <div class="dp-phone-frame"><img src="previews/mobile-05-roll-result.png?v=20261217-2" alt="手机端随机抽取结果票根：里斯本"></div>
+            <div class="dp-phone-cap"><b>03</b><div><strong>结果票根</strong><span>抽中城市、国家、气质、指数与两个行动；下方可继续看榜单。</span></div></div>
+          </div>
+          <div class="dp-phone-item">
+            <div class="dp-phone-frame"><img src="previews/mobile-06-city-kyoto-hero.png" alt="手机端城市旅行手册：京都封面与旅行档案"></div>
+            <div class="dp-phone-cap"><b>04</b><div><strong>城市手册</strong><span>顶部返回 / 收藏，底部粘性操作条；从封面直接进入七维内容。</span></div></div>
+          </div>
+        </div>
+
+        <div class="dp-mobile-note">
+          <span><b>断点</b> 800px 以下切换为手机布局 · 420px 以下进一步收紧字号与间距</span>
+          <span><b>操作</b> 收藏 / 摇下一个固定在拇指可达区 · 最小 44px</span>
+          <span><b>滚动</b> 榜单与图鉴横向 scroll-snap · 页面主体纵向滚动</span>
+          <span><b>输入</b> 触屏滑动切换轮播 · 无 hover 依赖</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--night" id="roller" aria-labelledby="rollerTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>05</b> THE CITY ROLLER / 随机抽取</p>
+            <h2 id="rollerTitle">把随机，做成一次<br><em>值得等待</em>的仪式。</h2>
+          </div>
+          <p class="dp-lede">不是弹窗里直接跳出一个名字。三只滚轴分别滚动城市、国家与气质，依次停稳之后，一张带邮戳的票根从机器下方递出来——结果本身就是下一段内容的入口。</p>
+        </header>
+
+        <div class="dp-flow-grid">
+          <article class="dp-flow-card">
+            <div class="dp-flow-card__meta"><span>STEP 01</span><span>READY</span></div>
+            <h3>待机 · 三只滚轴</h3>
+            <p>滚轴显示「下一站 / 世界 / 随遇」，红色主按钮只需要一次点击，或者从顶栏 / Dock 随时触发。</p>
+            <img src="previews/flow-roll-1-idle.png" alt="随机老虎机待机状态：三只滚轴显示下一站、世界、随遇">
+          </article>
+          <article class="dp-flow-card">
+            <div class="dp-flow-card__meta"><span>STEP 02</span><span>ROLLING</span></div>
+            <h3>滚动 · 依次停稳</h3>
+            <p>三只滚轴以不同的时长滚动并落定：城市 1.65s、国家 1.77s、气质 1.89s；过程中按钮禁用，状态灯切换为 ROLLING。</p>
+            <img src="previews/flow-roll-2-spinning.png" alt="随机老虎机滚动状态：三只滚轴高速转动，按钮变为正在摇">
+          </article>
+          <article class="dp-flow-card">
+            <div class="dp-flow-card__meta"><span>STEP 03</span><span>LOCKED</span></div>
+            <h3>落定 · 票根递出</h3>
+            <p>三轴锁定为目标城市，票根展示城市、国家、气质、随遇指数、最佳季节与建议停留；可直接打开城市手册或再摇一次。</p>
+            <img src="previews/flow-roll-3-result.png" alt="随机老虎机结果状态：抽中里斯本，票根显示旅行信息与打开城市手册按钮">
+          </article>
+        </div>
+
+        <div class="dp-subhead" style="border-color: var(--cream-line); margin-top: 40px;">
+          <h3 style="color: var(--cream);">落定后的整屏状态</h3>
+          <span style="color: rgba(246,241,231,.5);">ENTRY TO CITY FILE</span>
+        </div>
+        <figure class="dp-browser" style="margin-top: 16px;">
+          <div class="dp-browser__bar" aria-hidden="true">
+            <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+            <span class="dp-browser__url">suiyu.travel / 随机出发 · 结果已出</span>
+            <span class="dp-browser__size">1440 × 900</span>
+          </div>
+          <img src="previews/pc-10-roll-result.jpg" alt="随机抽取落定后的 PC 整屏：里斯本票根与后续行动">
+        </figure>
+
+        <div class="dp-flow-notes">
+          <article class="dp-flow-note">
+            <h4>触发入口</h4>
+            <p>顶栏「摇个城市」、首屏次按钮、老虎机主按钮、移动端 Dock 中心、城市页「换一个城市 / 摇下一个」共用同一个 `roll` 动作，并自动定位到老虎机。</p>
+          </article>
+          <article class="dp-flow-note">
+            <h4>随机规则</h4>
+            <p>从 132 个目的地等概率抽取；用户主动「再摇一次」时排除上一座，避免连续重复。结果完全由前端计算，无需请求后端。</p>
+          </article>
+          <article class="dp-flow-note">
+            <h4>节奏与反馈</h4>
+            <p>状态机：`READY → ROLLING → LOCKED`。落定后约 0.1s 显示票根并滚动到可见区域；`prefers-reduced-motion` 下跳过滚动动画直接出结果。</p>
+          </article>
+          <article class="dp-flow-note">
+            <h4>无障碍</h4>
+            <p>按钮文字随状态切换（摇一次 / 正在摇… / 再摇一次）；`aria-live` 宣布抽中结果；滚轴装饰对读屏隐藏，结果卡片结构可读。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--paper" id="city" aria-labelledby="cityTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>06</b> CITY FILE / 城市旅行手册</p>
+            <h2 id="cityTitle">一次偶然之后，<br>是一本<em>够用的说明书</em>。</h2>
+          </div>
+          <p class="dp-lede">城市手册以全屏 overlay 打开并写入 `#city=id`，可以返回、收藏或直接换一个城市。它不是百科长文，而是按旅行决策顺序组织的：先感受，再看地图与攻略，最后查档案与手册。</p>
+        </header>
+
+        <div class="dp-city-layout">
+          <figure class="dp-browser">
+            <div class="dp-browser__bar" aria-hidden="true">
+              <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+              <span class="dp-browser__url">suiyu.travel / 城市手册 / 京都</span>
+              <span class="dp-browser__size">1440 × 900</span>
+            </div>
+            <img src="previews/pc-08-city-kyoto-hero.jpg" alt="PC 城市旅行手册：京都封面、城市速写与旅行档案">
+          </figure>
+          <div class="dp-city-side">
+            <div class="dp-phone-frame"><img src="previews/mobile-06-city-kyoto-hero.png" alt="手机端京都城市手册封面"></div>
+            <div class="dp-phone-cap dp-phone-cap--paper"><b>MOBILE</b><div><strong>城市封面 + 档案</strong><span>封面首屏即城市名、气质关键词与随遇指数；底部固定收藏与摇下一个。</span></div></div>
+          </div>
+        </div>
+
+        <div class="dp-city-lower">
+          <figure class="dp-browser">
+            <div class="dp-browser__bar" aria-hidden="true">
+              <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+              <span class="dp-browser__url">suiyu.travel / 城市手册 / 京都 · 简要攻略与旅行手册</span>
+              <span class="dp-browser__size">1440 × 900</span>
+            </div>
+            <img src="previews/pc-09-city-kyoto-detail.jpg" alt="PC 城市旅行手册：简要攻略、城市切片与七维旅行手册" loading="lazy">
+          </figure>
+          <div>
+            <p class="dp-dim-intro">七个维度不是装饰，而是城市手册的目录，也是榜单的同一套语言。</p>
+            <div class="dp-dim-list">
+              <div class="dp-dim-item"><span>01</span><b>气候</b><p>什么时候去最舒服；给出最佳时间与建议停留。</p></div>
+              <div class="dp-dim-item"><span>02</span><b>美食</b><p>为哪几口值得专程；附 3 个必吃关键词。</p></div>
+              <div class="dp-dim-item"><span>03</span><b>宜居</b><p>住下来会不会自在；节奏、成本与生活感。</p></div>
+              <div class="dp-dim-item"><span>04</span><b>交通</b><p>怎么抵达、怎么移动最省心。</p></div>
+              <div class="dp-dim-item"><span>05</span><b>安全</b><p>安心程度与旅行容错率；必要的提醒。</p></div>
+              <div class="dp-dim-item"><span>06</span><b>景点</b><p>值得绕路的地方；3 个编辑精选。</p></div>
+              <div class="dp-dim-item"><span>07</span><b>文化</b><p>只在这座城才有的气质与入乡随俗。</p></div>
+            </div>
+            <p class="dp-dim-foot">右侧「旅行档案」在桌面端吸附在视口；手机端移到正文前，先给结论再展开细节。城市图片与第二张「城市切片」来自 Wikimedia Commons；132 条均有城市切片与完整旅行档案。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--deep" id="atlas132" aria-labelledby="atlas132Title">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>07</b> CITY ATLAS 132 / 全球城市图鉴</p>
+            <h2 id="atlas132Title">把图鉴，扩成一张<em>世界地图</em>。</h2>
+          </div>
+          <p class="dp-lede">图鉴现有 132 个全球目的地：中国 36、亚洲 22、欧洲 28、北美洲 16、南美洲 10、非洲 12、大洋洲 8。132 条使用同一 schema 与同一详情模板：七维评分、城市旅行手册、城市切片、重点区域地图、按实际设置的 2–5 个星标、简要旅行攻略全部一致，没有新增城市专用分支。2026-12-18 首批新增 12 个自然景观目的地（呼伦贝尔、长白山、神农架、西双版纳、中卫、张掖、青海湖、喀纳斯、稻城亚丁、林芝、恩施、腾冲）。</p>
+        </header>
+
+        <div class="dp-stat-grid" aria-label="图鉴扩展数据" style="margin-bottom: 28px;">
+          <div class="dp-stat"><strong>132</strong><span>个全球目的地</span></div>
+          <div class="dp-stat"><strong>3</strong><span>个星标 / 条目</span></div>
+          <div class="dp-stat"><strong>8</strong><span>个大洲筛选</span></div>
+          <div class="dp-stat"><strong>132</strong><span>座统一旅行手册</span></div>
+        </div>
+
+        <figure class="dp-browser">
+          <div class="dp-browser__bar" aria-hidden="true">
+            <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+            <span class="dp-browser__url">suiyu.travel / 城市图鉴 · 132 个目的地</span>
+            <span class="dp-browser__size">1440 × 900</span>
+          </div>
+          <img src="previews/pc-11-atlas-directory.jpg" alt="PC 城市图鉴：132 个目的地目录，大洲筛选与高清城市照片" loading="lazy">
+        </figure>
+
+        <div class="dp-city-lower">
+          <figure class="dp-browser">
+            <div class="dp-browser__bar" aria-hidden="true">
+              <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+              <span class="dp-browser__url">suiyu.travel / 城市图鉴 / 呼和浩特 · 地图与星标</span>
+              <span class="dp-browser__size">1440 × 900</span>
+            </div>
+            <img src="previews/pc-12-atlas-entry-map.jpg" alt="图鉴条目：重点区域地图、按实际设置的星标（2–5 个）、简要旅行攻略" loading="lazy">
+          </figure>
+          <div>
+            <p class="dp-dim-intro">地图不是装饰：一张静态区域地图，配上 01–03 三个可点的星标，把「先去哪、几点去」说清楚。</p>
+            <div class="dp-dim-list">
+              <div class="dp-dim-item"><span>01</span><b>重点区域地图</b><p>OpenStreetMap 底图快照；星标为地标、街区与观景/自然场景各一个，编号与路线一致。</p></div>
+              <div class="dp-dim-item"><span>02</span><b>简要旅行攻略</b><p>建议出发时间、推荐路线、3 个体验时间点与个性化提示；点击星标可在地图上直接看提示。</p></div>
+              <div class="dp-dim-item"><span>03</span><b>章节不重复</b><p>「简要旅行攻略」作为 03 独立成节，132 条一致；04 城市旅行手册每条都有（每维评分直接写在手册行内），不再单列「七维旅行指数」评分条。</p></div>
+              <div class="dp-dim-item"><span>04</span><b>返回与搜索</b><p>目录支持 8 个大洲筛选与关键词搜索；搜索「呼兰浩特」也会命中呼和浩特。从城市返回时保留筛选和滚动位置。</p></div>
+            </div>
+            <p class="dp-dim-foot">地图底图 © OpenStreetMap contributors；静态快照在构建期生成，页面运行时不请求地图瓦片 API。</p>
+          </div>
+        </div>
+
+        <figure class="dp-browser" style="margin-top: 32px;">
+          <div class="dp-browser__bar" aria-hidden="true">
+            <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+            <span class="dp-browser__url">suiyu.travel / 城市旅行手册 / 京都 · 地图与简要攻略</span>
+            <span class="dp-browser__size">1440 × 900</span>
+          </div>
+          <img src="previews/pc-14-city-kyoto-map.jpg" alt="京都城市手册：重点区域地图与简要旅行攻略" loading="lazy">
+        </figure>
+
+        <figure class="dp-browser" style="margin-top: 32px;">
+          <div class="dp-browser__bar" aria-hidden="true">
+            <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+            <span class="dp-browser__url">suiyu.travel / 城市旅行手册 / 呼和浩特 · 新增城市同样有 04 城市旅行手册</span>
+            <span class="dp-browser__size">1440 × 900</span>
+          </div>
+          <img src="previews/pc-15-atlas-entry-handbook.jpg" alt="新增城市呼和浩特的 04 城市旅行手册：7 节内容与每维评分" loading="lazy">
+        </figure>
+
+        <figure class="dp-browser" style="margin-top: 32px;">
+          <div class="dp-browser__bar" aria-hidden="true">
+            <span class="dp-browser__dots"><i></i><i></i><i></i></span>
+            <span class="dp-browser__url">suiyu.travel / 自然景观目的地 / 呼伦贝尔 · 4 个星标</span>
+            <span class="dp-browser__size">1440 × 900</span>
+          </div>
+          <img src="previews/pc-16-natural-hulunbuir.jpg" alt="自然景观新增目的地呼伦贝尔：4 个星标与简要旅行攻略" loading="lazy">
+        </figure>
+
+        <div class="dp-phone-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 30px;">
+          <div class="dp-phone-item">
+            <div class="dp-phone-frame"><img src="previews/mobile-09-atlas-entry.png" alt="手机端图鉴条目：重点区域地图与星标" loading="lazy"></div>
+            <div class="dp-phone-cap"><b>05</b><div><strong>手机端地图与星标</strong><span>地图随屏宽缩放，星标仍可点、可聚焦；触控目标 44px。</span></div></div>
+          </div>
+          <div class="dp-phone-item">
+            <div class="dp-phone-frame"><img src="previews/mobile-10-atlas-guide.png" alt="手机端图鉴条目：简要旅行攻略" loading="lazy"></div>
+            <div class="dp-phone-cap"><b>06</b><div><strong>手机端简要攻略</strong><span>出发时间、路线、时间点与个性化提示单列展开。</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--deep" id="ia" aria-labelledby="iaTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>08</b> INFORMATION ARCHITECTURE / 信息架构</p>
+            <h2 id="iaTitle">从首页到城市，<br>只有<em>三步距离</em>。</h2>
+          </div>
+          <p class="dp-lede">首页负责发现，互动层负责生成与筛选，城市手册负责承接。每一条路径最终都落到同一个「城市手册」，让开发只需要维护一个城市详情模板。</p>
+        </header>
+
+        <div class="dp-ia-grid">
+          <div class="dp-ia-col">
+            <div class="dp-ia-col__head">
+              <div><span>01 / ENTRY</span><h3>发现 · 首页</h3></div>
+              <em>Home</em>
+            </div>
+            <ul class="dp-ia-list">
+              <li><b>首屏封面轮播</b><span>5 张城市封面 · 7s 自动 · 左右箭头 / 分页 / 索引 / 触屏滑动</span></li>
+              <li><b>随机老虎机 City Roller</b><span>城市 / 国家 / 气质三滚轴 · 主按钮触发随机抽取</span><span class="dp-ia-tag">主转化入口</span></li>
+              <li><b>旅行者榜单 The Index</b><span>范围 Tab：中国 36 / 亚洲 58 / 全球 132；7 个维度的 Top 5</span></li>
+              <li><b>城市图鉴 City Files</b><span>4 张首页推荐 + 「查看全部 132 个目的地」打开图鉴目录</span></li>
+              <li><b>结尾 CTA / Footer</b><span>再摇一个 · 回到概览 · 设计说明</span></li>
+              <li><b>移动端 Dock</b><span>发现 / 摇城市（中央主键）/ 榜单</span></li>
+            </ul>
+          </div>
+          <div class="dp-ia-arrow" aria-hidden="true">→</div>
+          <div class="dp-ia-col">
+            <div class="dp-ia-col__head">
+              <div><span>02 / GENERATE</span><h3>生成与筛选</h3></div>
+              <em>Interaction</em>
+            </div>
+            <ul class="dp-ia-list">
+              <li><b>随机结果票根</b><span>城市 / 国家 / 气质 / 随遇指数 / 最佳季节 / 建议停留 → 打开城市手册 / 再摇一次</span></li>
+              <li><b>榜单 Top 5</b><span>城市行整行可点；切换范围只替换榜单数据并保留组件结构</span><span class="dp-ia-tag">中国 / 亚洲 / 全球</span></li>
+              <li><b>城市目录弹窗</b><span>8 个大洲筛选：全部 132 / 中国 36 / 亚洲 22 / 欧洲 28 / 北美洲 16 / 南美洲 10 / 非洲 12 / 大洋洲 8；关键词搜城市、英文名、国家、地区、标签与别名</span></li>
+              <li><b>收藏本地状态</b><span>localStorage 记录收藏城市；城市页与后续回访保持一致</span></li>
+              <li><b>Toast / 状态提示</b><span>收藏、取消收藏与结果播报；不打断当前任务</span></li>
+            </ul>
+          </div>
+          <div class="dp-ia-arrow" aria-hidden="true">→</div>
+          <div class="dp-ia-col">
+            <div class="dp-ia-col__head">
+              <div><span>03 / ARRIVE</span><h3>抵达 · 城市手册</h3></div>
+              <em>City File</em>
+            </div>
+            <ul class="dp-ia-list">
+              <li><b>城市封面</b><span>城市名 / 英文名 / 一句话气质 / 标签 / 随遇指数邮戳</span></li>
+              <li><b>城市速写 + 直接看</b><span>一段主编导语；地图 / 攻略 / 7 个维度章节锚点</span></li>
+              <li><b>简要旅行攻略</b><span>建议出发时间 / 推荐路线 / 3 个体验时间点 / 个性化提示</span></li>
+              <li><b>旅行档案（侧栏）</b><span>最佳时间 / 停留 / 预算 / 语言 / 货币 / 时区 / 坐标</span></li>
+              <li><b>七维旅行手册</b><span>01 气候 · 02 美食 · 03 宜居 · 04 交通 · 05 安全 · 06 景点 · 07 文化；每维评分与 10 分制直接写在手册行内</span></li>
+              <li><b>下一站</b><span>再摇一个城市；返回发现；收藏</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="dp-ia-global">
+          <b>GLOBAL / 全站</b>
+          <span>顶栏与品牌</span>
+          <span>移动端 Dock</span>
+          <span>Toast</span>
+          <span>键盘 Esc / 方向键</span>
+          <span>焦点管理</span>
+          <span>图片替代文本</span>
+          <span>prefers-reduced-motion</span>
+          <span>URL `#city=id`</span>
+          <span>localStorage 收藏</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--paper" id="flows" aria-labelledby="flowsTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>09</b> KEY FLOWS / 关键交互流程</p>
+            <h2 id="flowsTitle">三条路径，<br>把偶然变成<em>可预期</em>的操作。</h2>
+          </div>
+          <p class="dp-lede">所有交互都可以在没有后端的情况下闭环演示；状态、反馈与返回路径都写在下面，方便后续直接翻译成组件与事件。</p>
+        </header>
+
+        <div class="dp-routes">
+          <article class="dp-route">
+            <span class="dp-route__no">FLOW 01 / RANDOM</span>
+            <h3>摇出一个城市</h3>
+            <ol class="dp-steps">
+              <li><b>任一入口</b>：顶栏「摇个城市」/ 首屏「摇一个别的」/ 老虎机主按钮 / 移动端 Dock 中央 / 城市页「换一个城市」。</li>
+              <li><b>自动定位</b>：若不在老虎机区域，页面平滑滚动并停在 City Roller；移动端菜单自动收起。</li>
+              <li><b>开始滚动</b>：三只滚轴加速滚动，状态 READY → ROLLING，按钮禁用并显示「正在摇…」。</li>
+              <li><b>依次停稳</b>：三轴 1.65–1.89s 后锁定为同一座城市的「城市 / 国家 / 气质」，状态 LOCKED。</li>
+              <li><b>票根出现</b>：滚动到可见区；点「打开城市手册」进入城市页，点「再摇一次」排除上一座继续抽。</li>
+            </ol>
+          </article>
+          <article class="dp-route">
+            <span class="dp-route__no">FLOW 02 / SCOPE TABS</span>
+            <h3>切换榜单范围</h3>
+            <ol class="dp-steps">
+              <li><b>点击或方向键</b>：中国 / 亚洲 / 全球三个 Tab；选中项反白，范围计数与说明同步更新。</li>
+              <li><b>数据重排</b>：按当前范围筛选城市，按维度分数降序取 Top 5；七张榜单同时替换。</li>
+              <li><b>轻量过渡</b>：榜单区 160ms 淡出 → 重绘 → 淡入；手机端滚动位置回到第一张。</li>
+              <li><b>进入城市</b>：点击任意榜单行（城市名 + 国家 + 分数）打开对应城市手册。</li>
+            </ol>
+          </article>
+          <article class="dp-route">
+            <span class="dp-route__no">FLOW 03 / CITY FILE</span>
+            <h3>阅读并收藏一座城市</h3>
+            <ol class="dp-steps">
+              <li><b>打开</b>：从轮播主按钮、榜单行、图鉴卡片、目录卡片或票根进入；URL 写入 `#city=slug`。</li>
+              <li><b>浏览</b>：顶部为封面与城市名；「直接看」锚点跳到气候、美食、宜居、交通、安全、景点、文化。</li>
+              <li><b>收藏</b>：顶部书签或手机底部「收藏」切换状态，写入 localStorage，并出现 Toast 提示。</li>
+              <li><b>离开或继续</b>：返回发现 / 按 Esc / 浏览器返回关闭 overlay；「摇下一个城市」直接回到老虎机继续抽。</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dp-section dp-section--night" id="handoff" aria-labelledby="handoffTitle">
+      <div class="dp-container">
+        <header class="dp-section-head">
+          <div>
+            <p class="dp-kicker"><b>10</b> HANDOFF / 开发交接</p>
+            <h2 id="handoffTitle">设计图之外，<br>还给开发一份<em>地图</em>。</h2>
+          </div>
+          <p class="dp-lede">以下文件与约定足以直接进入实现。设计稿中的城市评分与文案为示意数据，上线前替换为真实内容；图片仅用于设计预览。</p>
+        </header>
+
+        <div class="dp-handoff-grid">
+          <div>
+            <div class="dp-handoff-card">
+              <h3>交付文件</h3>
+              <ul class="dp-handoff-list">
+                <li><b>index.html</b> — 可点击、响应式的完整交互原型（首页 / 随机抽取 / 城市手册 / 城市目录）。</li>
+                <li><b>design-preview.html</b> — 本设计图预览，含 PC / 手机端截图、信息架构与关键流程。</li>
+                <li><b>handoff.md</b> — 信息架构、状态机、数据字段、响应式与验收清单。</li>
+                <li><b>assets/</b> — 本地字体、城市图片（Wikimedia Commons）与样式脚本；<b>previews/</b> — 全量截图。</li>
+                <li><b>opendesign/design-systems/suiyu-atlas/</b> — 视觉 token 与使用说明。</li>
+              </ul>
+            </div>
+            <div class="dp-handoff-card">
+              <h3>实现建议</h3>
+              <p>可沿用原生 HTML + CSS + JS 结构，也可迁移到 React / Vue。将城市数据做成独立 JSON / CMS；榜单排序与随机抽取均为纯前端派生；城市图片建议接入响应式图片服务并补全版权信息。</p>
+              <ul class="dp-handoff-list">
+                <li>滚动位置、overlay 滚动与返回栈由同一状态机管理；历史记录用 hash 同步。</li>
+                <li>图片宽度 ≥ 2400px，移动端用 `srcset`；首屏第一张图预加载。</li>
+                <li>榜单分数与城市手册评分共用同一数据源，避免两处维护。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="dp-handoff-card">
+            <h3>关键约定</h3>
+            <table class="dp-spec-table">
+              <tbody>
+                <tr><th>BREAKPOINTS</th><td>桌面 12 栏 ≥1120px · 紧凑 980–1120px · 导航收拢 ≤980px · 手机 ≤800px（底部 Dock）· 小屏 ≤420px</td></tr>
+                <tr><th>SCREENS</th><td>首页 · 城市手册全屏 overlay · 城市目录 dialog · 随机票根结果态</td></tr>
+                <tr><th>DATA</th><td>榜单 / 随机 / 图鉴 132 条统一使用 data.js 唯一主表（7 维评分 · 3 个范围：中国 36 / 亚洲 58 / 全球 132）；统一 schema：7 维评分 + 7 节手册 + 城市切片 + 地图 + 2–5 星标 + 简要攻略</td></tr>
+                <tr><th>TYPE</th><td>Noto Serif SC Variable · Fraunces · Noto Sans SC Variable · 本地字体文件</td></tr>
+                <tr><th>MOTION</th><td>hero zoom 8s · 滚轴 1.65–1.89s · 榜单 fade 160ms · overlay 350ms · reduced-motion 关闭</td></tr>
+                <tr><th>ACCESSIBILITY</th><td>44px 触控 · focus-visible · aria-selected · aria-live · 语义标题 · 键盘 Esc / 方向键</td></tr>
+              </tbody>
+            </table>
+            <div class="dp-handoff-actions">
+              <a class="dp-btn dp-btn--light" href="index.html" target="_blank" rel="noopener">打开交互原型 →</a>
+              <a class="dp-btn dp-btn--ghost-light" href="handoff.md" target="_blank" rel="noopener">查看 handoff.md</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dp-final-links">
+          <p>随遇 SUIYU · 把下一站，交给偶然。</p>
+          <a class="dp-btn dp-btn--primary" href="index.html" target="_blank" rel="noopener">去摇一个城市 →</a>
+        </div>
+        <div class="dp-footer">
+          <span>© 2026 SUIYU · DESIGN PREVIEW v1.0</span>
+          <span>IMAGES: WIKIMEDIA COMMONS · TYPEFACES: NOTO SERIF SC / NOTO SANS SC / FRAUNCES</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const bar = document.getElementById("dpProgress");
+      const topbar = document.getElementById("dpTopbar");
+      function onScroll() {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        if (bar) bar.style.width = pct + "%";
+        if (topbar) topbar.classList.toggle("is-solid", window.scrollY > 70);
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll);
+      onScroll();
+    })();
+  </script>
+</body>
+</html>
