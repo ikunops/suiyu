@@ -19,7 +19,7 @@
   ];
 
   // data.js is the single city table: every ranking, atlas, detail and roll
-  // reads the same 132 records.
+  // reads the same city records.
   const ATLAS_LIST = CITIES.slice().sort(function (a, b) {
     const ai = ATLAS_CONTINENTS.indexOf(a.continent);
     const bi = ATLAS_CONTINENTS.indexOf(b.continent);
@@ -27,7 +27,7 @@
   });
   const ATLAS_NUMBER = new Map(ATLAS_LIST.map(function (city, index) { return [city.id, index + 1]; }));
   const BY_ID = new Map(CITIES.map(function (city) { return [city.id, city]; }));
-  // The roll pool is the unique key of every atlas entry (all 132 destinations),
+  // The roll pool is the unique key of every atlas entry (all destinations),
   // ordered by the atlas list. Keep IDs as the pool so the last result can be
   // excluded unambiguously.
   const ROLL_IDS = ATLAS_LIST.map(function (city) { return city.id; });
@@ -807,9 +807,7 @@
       '    </section>'
     ].join("");
 
-    const jumpDefs = [["map", "地图"], ["guide", "攻略"]].concat(
-      DIMS.map(function (d) { return [d.key, d.zh]; })
-    );
+    const jumpDefs = (city.mapImg ? [["map", "地图"]] : []).concat([["guide", "攻略"]], DIMS.map(function (d) { return [d.key, d.zh]; }));
     const jumpButtons = jumpDefs.map(function (item) {
       return '<button type="button" data-jump="' + item[0] + '">' + item[1] + '</button>';
     }).join("");
@@ -836,7 +834,7 @@
       '<div class="city-fact"><dt>语言</dt><dd>' + esc(city.language) + '</dd></div>',
       '<div class="city-fact"><dt>货币</dt><dd>' + esc(city.currency) + '</dd></div>',
       '<div class="city-fact"><dt>时区</dt><dd>' + esc(city.timezone) + '</dd></div>',
-      '<div class="city-fact"><dt>坐标</dt><dd>' + esc(city.coords) + '</dd></div>'
+      city.coords ? '<div class="city-fact"><dt>坐标</dt><dd>' + esc(city.coords) + '</dd></div>' : ''
     ].join("");
 
     const asideNote = '旅行档案由「随遇」编辑部整理。<br>评分与文案为概念设计示意。<br>地图底图 © OpenStreetMap contributors。';

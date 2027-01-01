@@ -100,7 +100,7 @@
         <svg class="icon" aria-hidden="true"><use href="#i-dice"></use></svg>
         摇一个城市
       </button>
-      <p>把下一站，交给偶然。<br>132 个图鉴目的地 · 7 个旅行维度 · 1 次不期而遇</p>
+      <p>把下一站，交给偶然。<br>251 个图鉴目的地 · 7 个旅行维度 · 1 次不期而遇</p>
     </div>
   </div>
 
@@ -133,7 +133,7 @@
           <h2 class="roller-title" id="rollerTitle">把下一站，<br><em>交给偶然。</em></h2>
           <p>选不出目的地的时候，就让这台老虎机替你决定。三只滚轴停下，一张登机牌就会递到你手里。</p>
           <div class="roller-meta">
-            <span>132 个图鉴目的地</span>
+            <span>251 个图鉴目的地</span>
             <span>7 个旅行维度</span>
             <span>0 次纠结</span>
           </div>
@@ -151,7 +151,7 @@
               <div class="slot-reel" data-reel="2"><div class="reel-track"></div></div>
             </div>
             <div class="slot-controls">
-              <span class="slot-controls__hint">从 132 个目的地中<br>随机抽出一站</span>
+              <span class="slot-controls__hint">从 251 个目的地中<br>随机抽出一站</span>
               <button class="roll-btn" id="rollBtn" type="button">
                 <svg class="icon" aria-hidden="true"><use href="#i-dice"></use></svg>
                 <span id="rollBtnLabel">摇一次</span>
@@ -178,11 +178,11 @@
 
         <div class="rank-tabs-wrap" id="rankTabs">
           <div class="rank-tabs" role="tablist" aria-label="榜单范围">
-            <button class="rank-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="rankGrid" data-scope="china">中国 <small>36</small></button>
-            <button class="rank-tab" type="button" role="tab" aria-selected="false" aria-controls="rankGrid" tabindex="-1" data-scope="asia">亚洲 <small>58</small></button>
-            <button class="rank-tab" type="button" role="tab" aria-selected="false" aria-controls="rankGrid" tabindex="-1" data-scope="world">全球 <small>132</small></button>
+            <button class="rank-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="rankGrid" data-scope="china">中国 <small>77</small></button>
+            <button class="rank-tab" type="button" role="tab" aria-selected="false" aria-controls="rankGrid" tabindex="-1" data-scope="asia">亚洲 <small>117</small></button>
+            <button class="rank-tab" type="button" role="tab" aria-selected="false" aria-controls="rankGrid" tabindex="-1" data-scope="world">全球 <small>251</small></button>
           </div>
-          <span class="rank-scope-note" id="scopeNote">范围 · 中国 · 36 座城市 · 7 个维度</span>
+          <span class="rank-scope-note" id="scopeNote">范围 · 中国 · 77 座城市 · 7 个维度</span>
         </div>
 
         <div class="rank-grid" id="rankGrid" role="tabpanel" aria-live="polite"></div>
@@ -199,10 +199,10 @@
         <div class="atlas-head">
           <div>
             <span class="section-index">04 / CITY FILES</span>
-            <h2 id="atlasTitle">城市图鉴 <span>132 个全球目的地 · 每个都有地图与攻略</span></h2>
+            <h2 id="atlasTitle">城市图鉴 <span>251 个全球目的地 · 七维评分、城市手册与旅行攻略</span></h2>
           </div>
           <button class="link-btn" id="openAtlas" type="button">
-            查看全部 132 个目的地
+            查看全部 251 个目的地
             <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
           </button>
         </div>
@@ -216,8 +216,8 @@
         <h2 id="closingTitle">世界很大，<br>下一站，<em>随遇。</em></h2>
         <div class="closing-bottom">
           <div class="closing-meta">
-            <span>132 个图鉴目的地</span>
-            <span>132 个可抽取目的地</span>
+            <span>251 个图鉴目的地</span>
+            <span>251 个可抽取目的地</span>
             <span>7 个维度</span>
             <span>1 次偶然</span>
           </div>
@@ -287,7 +287,7 @@
       <div>
         <span class="section-index">05 / CITY DIRECTORY</span>
         <h3 id="atlasDialogTitle">城市图鉴</h3>
-        <p>132 个全球城市与区域。每个条目都有重点区域地图、星标和简要旅行攻略；按大洲筛选或直接搜索。</p>
+        <p>251 个全球城市与区域。每个条目都有七维评分、城市手册和一日锚点，部分城市附重点区域地图；按大洲筛选或直接搜索。</p>
       </div>
       <button class="dialog-close" id="atlasDialogClose" type="button" aria-label="关闭城市图鉴">
         <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
@@ -296,18 +296,18 @@
     <div class="atlas-dialog__body">
       <div class="atlas-tools">
         <div class="atlas-filters" role="group" aria-label="筛选城市范围">
-          <button class="atlas-filter is-active" type="button" data-atlas-filter="all">全部 <span>132</span></button>
-          <button class="atlas-filter" type="button" data-atlas-filter="china">中国 <span>36</span></button>
-          <button class="atlas-filter" type="button" data-atlas-filter="asia">亚洲 <span>22</span></button>
-          <button class="atlas-filter" type="button" data-atlas-filter="europe">欧洲 <span>28</span></button>
-          <button class="atlas-filter" type="button" data-atlas-filter="north-america">北美洲 <span>16</span></button>
-          <button class="atlas-filter" type="button" data-atlas-filter="south-america">南美洲 <span>10</span></button>
-          <button class="atlas-filter" type="button" data-atlas-filter="africa">非洲 <span>12</span></button>
-          <button class="atlas-filter" type="button" data-atlas-filter="oceania">大洋洲 <span>8</span></button>
+          <button class="atlas-filter is-active" type="button" data-atlas-filter="all">全部 <span>251</span></button>
+          <button class="atlas-filter" type="button" data-atlas-filter="china">中国 <span>77</span></button>
+          <button class="atlas-filter" type="button" data-atlas-filter="asia">亚洲 <span>40</span></button>
+          <button class="atlas-filter" type="button" data-atlas-filter="europe">欧洲 <span>48</span></button>
+          <button class="atlas-filter" type="button" data-atlas-filter="north-america">北美洲 <span>33</span></button>
+          <button class="atlas-filter" type="button" data-atlas-filter="south-america">南美洲 <span>19</span></button>
+          <button class="atlas-filter" type="button" data-atlas-filter="africa">非洲 <span>22</span></button>
+          <button class="atlas-filter" type="button" data-atlas-filter="oceania">大洋洲 <span>12</span></button>
         </div>
         <label class="sr-only" for="atlasSearch">搜索城市或国家</label>
         <input class="atlas-search" id="atlasSearch" type="search" placeholder="搜索城市 / 国家 / 特色" autocomplete="off">
-        <span class="atlas-count" id="atlasCount">132 / 132</span>
+        <span class="atlas-count" id="atlasCount">251 / 251</span>
       </div>
       <div class="atlas-dialog-grid" id="atlasDialogGrid"></div>
     </div>
@@ -315,7 +315,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/data.js?v=20261218-8"></script>
-  <script src="assets/js/app.js?v=20261220-2"></script>
+  <script src="assets/js/data.js?v=20270102-1"></script>
+  <script src="assets/js/app.js?v=20270102-1"></script>
 </body>
 </html>
